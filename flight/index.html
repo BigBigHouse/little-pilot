@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#83dcff">
+  <title>小小飞行家 · 海岛大冒险</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/flight/style.css">
+  <script src="/flight/play.js" defer></script>
+  <script src="/flight/manage.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <header>
+    <div class="tools">
+      <button class="circle" id="sound" aria-label="音效" aria-pressed="true"><svg><use href="/flight/art.svg#sound"/></svg></button>
+    </div>
+    <h1><span>小小</span>飞行家</h1>
+    <button id="parent"><svg><use href="/flight/art.svg#lock"/></svg>家长入口</button>
+  </header>
+  <main>
+    <section id="board" aria-label="海岛环形棋盘">
+      <div class="island">
+        <img src="/flight/island.svg" alt="">
+        <div class="ribbon">海岛大冒险</div>
+        <div id="position"></div>
+      </div>
+      <div id="pawn" hidden><svg role="img" aria-label="我的小飞机"><use href="/flight/art.svg#plane"/></svg></div>
+    </section>
+    <aside>
+      <div class="counter">
+        <button data-log="stars"><svg><use href="/flight/art.svg#star"/></svg><span>我的星星<b id="stars">0</b></span></button>
+        <button data-log="cash"><svg><use href="/flight/art.svg#one"/></svg><span>我的奖励<b id="money">0 元</b></span></button>
+      </div>
+      <section class="cockpit">
+        <div class="fuel">今日剩余 <strong id="remaining">…</strong> 次</div>
+        <div class="stage">
+          <div class="die" id="die" aria-label="骰子">
+            <div class="cube" id="cube"></div>
+          </div>
+        </div>
+        <button class="primary" id="roll" disabled>掷骰子</button>
+        <p role="status" id="message">正在准备航线…</p>
+      </section>
+      <button id="history"><svg><use href="/flight/art.svg#log"/></svg>飞行记录<span id="distance"></span><i>›</i></button>
+    </aside>
+  </main>
+  <dialog id="modal" aria-labelledby="heading">
+    <button aria-label="关闭" class="close" id="close">×</button>
+    <section id="content"></section>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

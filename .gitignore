@@ -1,0 +1,27 @@
+# Local data, build outputs and personal assets
+.DS_Store
+.env*
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.log
+*.pem
+*.key
+*.p12
+*.mobileprovision
+.venv/
+node_modules/
+output/
+build/
+dist/
+data/
+*.exe
+*.dmg
+*.app/
+*.webp
+*.jpg
+*.jpeg
+*.heic
+*.mp4
+*.mov
